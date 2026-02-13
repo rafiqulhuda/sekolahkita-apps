@@ -1,36 +1,141 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎓 SekolahKita Apps - EduPilih
 
-## Getting Started
+Platform rekomendasi sekolah yang membantu siswa menemukan sekolah impian berdasarkan minat, bakat, dan lokasi.
 
-First, run the development server:
+![Next.js](https://img.shields.io/badge/Next.js-16.1.6-black)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.0-38bdf8)
+
+## ✨ Fitur
+
+- 🔍 **Pencarian Sekolah** - Cari sekolah berdasarkan nama dan lokasi
+- 🎯 **Filter Canggih** - Filter berdasarkan tipe, akreditasi, dan biaya
+- 📊 **Rating & Review** - Lihat rating dan informasi detail sekolah
+- 🏫 **Kategori Lengkap** - SMA, SMK, Universitas, dan Sekolah Internasional
+- 📱 **Responsive Design** - Tampilan optimal di semua perangkat
+
+## 🚀 Tech Stack
+
+- **Framework**: Next.js 16 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Icons**: Lucide React
+- **Deployment**: Vercel (recommended)
+
+## 📦 Installation
 
 ```bash
+# Clone repository
+git clone https://github.com/rafiqulhuda/sekolahkita-apps.git
+
+# Masuk ke directory
+cd sekolahkita-apps
+
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Buka [http://localhost:3000](http://localhost:3000) di browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🌿 Branch Strategy
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Project ini menggunakan 3 branch utama:
 
-## Learn More
+- **`production`** - Production-ready code, deployed to production
+- **`staging`** - Testing environment before production
+- **`development`** - Active development branch
 
-To learn more about Next.js, take a look at the following resources:
+### Workflow
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+development → staging → production
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📁 Project Structure
 
-## Deploy on Vercel
+```
+sekolahkita_apps/
+├── src/
+│   ├── app/              # Next.js App Router pages
+│   │   ├── page.tsx      # Homepage
+│   │   ├── search/       # Search page
+│   │   └── schools/      # School detail pages
+│   ├── components/       # React components
+│   │   ├── ui/           # UI components (Button, Card, etc)
+│   │   ├── Navbar.tsx
+│   │   ├── Footer.tsx
+│   │   └── HomeSearchForm.tsx
+│   └── lib/
+│       ├── data.ts       # School data
+│       └── utils.ts      # Utility functions
+├── public/               # Static assets
+└── package.json
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🛠️ Available Scripts
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+# Development
+npm run dev
+
+# Build for production
+npm run build
+
+# Start production server
+npm start
+
+# Lint code
+npm run lint
+```
+
+## 🎨 Features Detail
+
+### Homepage
+- Hero section dengan search form
+- Kategori sekolah (SMA, SMK, International)
+- Featured schools showcase
+- Cara kerja rekomendasi
+
+### Search Page
+- Real-time filtering
+- Multiple filter options (type, accreditation, price)
+- Responsive grid layout
+- School cards dengan detail lengkap
+
+### School Detail Page
+- Informasi lengkap sekolah
+- Rating dan akreditasi
+- Lokasi dan kontak
+- Fasilitas dan program
+
+## 🤝 Contributing
+
+Contributions are welcome! Please follow these steps:
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+## 📝 License
+
+This project is licensed under the MIT License.
+
+## 👨‍💻 Author
+
+**Rafiqul Huda**
+- GitHub: [@rafiqulhuda](https://github.com/rafiqulhuda)
+
+## 🙏 Acknowledgments
+
+- Next.js team for the amazing framework
+- Unsplash for the beautiful images
+- Lucide for the icon set
+
+---
+
+Made with ❤️ by Rafiqul Huda
